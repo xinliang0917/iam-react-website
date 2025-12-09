@@ -1,0 +1,915 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* IAM应用容器 */
+.iam-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 导航栏样式 - 更接近官方网站的设计 */
+.navbar {
+  background-color: #000;
+  color: #fff;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo-image {
+  height: 50px;
+  width: auto;
+}
+
+.logo h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #22bbdd;
+}
+
+/* 主横幅区域 - 更接近官方网站的设计 */
+.hero-section {
+  background-color: #000;
+  color: #fff;
+  padding: 8rem 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h2 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #22bbdd;
+}
+
+/* 通用区域容器 */
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+/* 标题样式 */
+h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  color: #000;
+}
+
+/* 锦标赛信息区域 */
+.championships {
+  background-color: #f0f0f0;
+}
+
+.championship-info {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.championship-info h4 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #22bbdd;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.championship-info p {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.info-button {
+  background-color: #22bbdd;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 0;
+}
+
+.info-button:hover {
+  background-color: #1a9ccc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 会员区域 */
+.membership {
+  background-color: #fff;
+  text-align: center;
+}
+
+.membership-button {
+  background-color: #000;
+  color: #fff;
+  border: 2px solid #22bbdd;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 0;
+}
+
+.membership-button:hover {
+  background-color: #22bbdd;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 活动区域 - 更接近官方网站的设计 */
+.events {
+  background-color: #f0f0f0;
+  padding: 3rem 0;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.event-card {
+  background-color: #fff;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.event-date {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.event-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.event-location {
+  font-size: 1.1rem;
+  color: #22bbdd;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+/* 统计和合作伙伴区域 - 更接近官方网站的设计 */
+.footer-sections {
+  background-color: #000;
+  color: #fff;
+  padding: 3rem 0;
+}
+
+.stats-partner-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 2rem;
+}
+
+.stats-partner-container h3 {
+  color: #fff;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 1.4rem;
+}
+
+/* 页脚样式 */
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding: 2rem 0;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* 通用页面样式 */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-hero {
+  background-color: #f5f5f5;
+  padding: 8rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.page-hero .hero-content h2 {
+  font-size: 3.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #22bbdd;
+  margin: 0;
+}
+
+/* 列表和网格通用样式 */
+.news-grid,
+.videos-grid,
+.levels-grid,
+.benefits-grid,
+.rankings-table-container,
+.records-grid,
+.country-stats-grid,
+.titles-grid,
+.history-grid,
+.regional-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* 卡片通用样式 */
+.news-card,
+.video-card,
+.membership-card,
+.benefit-card,
+.record-card,
+.country-stats-card,
+.title-card,
+.history-card,
+.event-card {
+  border: 1px solid #e0e0e0;
+  padding: 1.5rem;
+  border-radius: 0;
+  transition: all 0.3s ease;
+}
+
+.news-card:hover,
+.video-card:hover,
+.membership-card:hover,
+.benefit-card:hover,
+.record-card:hover,
+.country-stats-card:hover,
+.title-card:hover,
+.history-card:hover,
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.news-card.featured,
+.video-card.featured,
+.event-card.featured {
+  grid-column: 1 / -1;
+  padding: 2rem;
+}
+
+/* 表单和按钮样式 */
+.newsletter-form,
+.rankings-filter,
+.stats-filters {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.newsletter-input,
+.rankings-select,
+.stats-select {
+  padding: 0.8rem 1.5rem;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  flex: 1;
+  min-width: 200px;
+}
+
+/* 分类和视图按钮样式 */
+.categories-container,
+.view-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.category-button,
+.view-button {
+  padding: 0.8rem 1.5rem;
+  background-color: transparent;
+  border: 1px solid #ddd;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.category-button:hover,
+.view-button:hover {
+  background-color: #22bbdd;
+  color: white;
+  border-color: #22bbdd;
+}
+
+.category-button.active,
+.view-button.active {
+  background-color: #22bbdd;
+  color: white;
+  border-color: #22bbdd;
+}
+
+/* 表格样式 */
+.rankings-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+}
+
+.rankings-table th,
+.rankings-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.rankings-table th {
+  background-color: #f5f5f5;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rankings-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* 倒计时样式 */
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.countdown-item {
+  text-align: center;
+}
+
+.countdown-number {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #22bbdd;
+}
+
+.countdown-label {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+/* 其他通用样式 */
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.page-numbers {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.page-number {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  background-color: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.page-number:hover {
+  background-color: #22bbdd;
+  color: white;
+  border-color: #22bbdd;
+}
+
+.page-number.active {
+  background-color: #22bbdd;
+  color: white;
+  border-color: #22bbdd;
+}
+
+.map-placeholder,
+.chart-placeholder {
+  background-color: #f5f5f5;
+  padding: 3rem;
+  text-align: center;
+  border: 1px solid #ddd;
+  margin: 2rem 0;
+}
+
+.video-thumbnail {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.video-thumbnail img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.video-duration {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+}
+
+/* Subnavbar styles */
+.subnavbar {
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem 0;
+  margin-bottom: 2rem;
+}
+
+.subnavbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.subnav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.subnav-link {
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  padding: 0.5rem 0;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.subnav-link:hover {
+  color: #22bbdd;
+  border-bottom-color: #22bbdd;
+}
+
+.subnav-link.active {
+  color: #22bbdd;
+  border-bottom-color: #22bbdd;
+  font-weight: 600;
+}
+
+/* Statistics content area */
+.statistics-content {
+  min-height: 60vh;
+}
+
+.statistics-subpage {
+  background-color: #fff;
+}
+
+/* Score calculator styles */
+.score-calculator-container {
+  margin-top: 2rem;
+  overflow-x: auto;
+}
+
+.score-calculator-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border: 1px solid #ddd;
+}
+
+.score-calculator-table th {
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.score-calculator-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  vertical-align: top;
+}
+
+.discipline-name {
+  width: 20%;
+}
+
+.discipline-link {
+  color: #0066cc;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.discipline-link:hover {
+  text-decoration: underline;
+}
+
+.formula {
+  width: 30%;
+  font-family: monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+.raw-score {
+  width: 25%;
+}
+
+.points {
+  width: 15%;
+  font-weight: 600;
+  text-align: center;
+}
+
+.score-input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+  margin-top: 4px;
+}
+
+.speedcards-inputs {
+  display: flex;
+  gap: 12px;
+}
+
+.speedcards-inputs > div {
+  flex: 1;
+}
+
+.total-row {
+  background-color: #f0f8ff;
+  font-weight: 700;
+}
+
+.total-label {
+  text-align: right;
+  padding-right: 20px;
+  color: #333;
+}
+
+.total-points {
+  background-color: #e6f3ff;
+  color: #0066cc;
+  font-size: 1.1rem;
+}
+
+/* Training page styles */
+.training-section {
+  background-color: #f9f9f9;
+  padding: 4rem 0;
+}
+
+.training-container {
+  background-color: #fff;
+  border: 2px solid #22bbdd;
+  padding: 3rem;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.training-container h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #333;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+.dropdown-container {
+  margin-bottom: 2rem;
+}
+
+.competition-dropdown,
+.discipline-dropdown {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+  min-width: 300px;
+}
+
+.training-options {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  margin: 3rem 0;
+}
+
+.training-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.training-image {
+  width: 300px;
+  height: 200px;
+  background-color: #f0f0f0;
+  border: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.training-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.training-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.training-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.go-button {
+  background-color: #22bbdd;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 150px;
+}
+
+.go-button:hover {
+  background-color: #1a9ccc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.resume-button {
+  background-color: transparent;
+  color: #22bbdd;
+  border: 1px solid #22bbdd;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 250px;
+}
+
+.resume-button:hover {
+  background-color: #22bbdd;
+  color: #fff;
+}
+
+.training-note {
+  margin-top: 2rem;
+}
+
+.training-note p {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* 响应式设计 */
+@media (max-width: 992px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  
+  .stats-partner-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .training-options {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .subnav-links {
+    gap: 1rem;
+  }
+  
+  .subnav-link {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .nav-links {
+    flex-direction: column;
+    margin-top: 1rem;
+  }
+  
+  .nav-links a,
+  .nav-links Link {
+    margin: 0.5rem 0;
+  }
+  
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+  
+  .page-hero .hero-content h2 {
+    font-size: 2rem;
+  }
+  
+  .section-container {
+    padding: 2rem 1rem;
+  }
+  
+  h3 {
+    font-size: 1.5rem;
+  }
+  
+  .events-grid,
+  .news-grid,
+  .videos-grid,
+  .levels-grid,
+  .benefits-grid,
+  .records-grid,
+  .country-stats-grid,
+  .titles-grid,
+  .history-grid,
+  .regional-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-partner-container {
+    flex-direction: column;
+  }
+  
+  .stats-section,
+  .partners-section {
+    margin-bottom: 2rem;
+  }
+  
+  .countdown-container {
+    gap: 1rem;
+  }
+  
+  .countdown-number {
+    font-size: 2rem;
+  }
+  
+  .newsletter-form,
+  .rankings-filter,
+  .stats-filters {
+    flex-direction: column;
+  }
+  
+  .pagination {
+    flex-direction: column;
+  }
+  
+  .training-container {
+    padding: 2rem 1rem;
+  }
+  
+  .competition-dropdown,
+  .discipline-dropdown {
+    min-width: 250px;
+  }
+  
+  .training-image {
+    width: 250px;
+    height: 167px;
+  }
+}
