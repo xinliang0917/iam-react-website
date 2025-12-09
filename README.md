@@ -59,40 +59,6 @@ src/
 └── main.jsx             # Application entry point
 ```
 
-## Key Features
-
-### 1. Navigation
-- Responsive navigation bar with dropdown menu for mobile devices
-- Sub-navigation for Statistics page
-- Active link highlighting
-
-### 2. Pages
-- **Home**: Introduction to IAM, upcoming events, and key information
-- **Championships**: World Memory Championship details and history
-- **News**: Latest updates and articles from the memory sports community
-- **Training**: Training resources and practice tools
-- **Events**: Calendar of upcoming competitions and workshops
-- **Statistics**: Comprehensive statistics section with multiple subpages
-  - World Rankings
-  - National Rankings
-  - Records
-  - Competitors
-  - Competitions
-  - Score Calculator
-
-### 3. Design
-- Modern, clean UI with consistent styling
-- Responsive design for all screen sizes
-- Professional color scheme with IAM branding
-- Smooth animations and transitions
-
-### 4. Functionality
-- Dynamic content rendering
-- Interactive forms and inputs
-- Score calculation for championship events
-- Filtering and sorting capabilities
-- Responsive layouts
-
 ## Installation
 
 1. Clone the repository:
@@ -136,17 +102,6 @@ To preview the production build locally:
 npm run preview
 ```
 
-## Development Guidelines
-
-### Code Style
-
-- Use ES6+ syntax
-- Follow React best practices
-- Use functional components with hooks
-- Keep components small and focused
-- Use meaningful variable and component names
-- Write descriptive comments in English
-
 ### Linting
 
 To run ESLint checks:
@@ -154,44 +109,3 @@ To run ESLint checks:
 ```bash
 npm run lint
 ```
-
-### Git Workflow
-
-- Create feature branches for new features
-- Write clear commit messages
-- Pull request process for code review
-
-## Building for Production
-
-The production build is optimized for performance:
-
-- Minified HTML, CSS, and JavaScript
-- Code splitting for faster initial load times
-- Optimized asset loading
-- Generated source maps for debugging
-
-## Deployment
-
-The application can be deployed to any static hosting service, such as:
-- Vercel
-- Netlify
-- GitHub Pages
-- AWS S3 with CloudFront
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## Contact
-
-For questions or inquiries about the IAM React Website, please contact the development team at [info@iam-memory.org](mailto:info@iam-memory.org).
-
----
-
-**International Association of Memory**
-
-*The Home of Memory Sports*
