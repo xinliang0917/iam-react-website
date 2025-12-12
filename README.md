@@ -7,12 +7,8 @@ This is the official website for the International Association of Memory (IAM), 
 - [Project Overview](#project-overview)
 - [Technology Stack](#technology-stack)
 - [Project Structure](#project-structure)
-- [Key Features](#key-features)
 - [Installation](#installation)
 - [Running the Application](#running-the-application)
-- [Building for Production](#building-for-production)
-- [Development Guidelines](#development-guidelines)
-- [License](#license)
 
 ## Project Overview
 
